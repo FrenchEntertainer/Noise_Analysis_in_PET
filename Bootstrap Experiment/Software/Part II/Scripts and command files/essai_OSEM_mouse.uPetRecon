@@ -1,0 +1,19 @@
+#MicroPet FORE Reconstruction Settings
+
+rebin_type	3
+hires	1
+norm_filename	D:\Aurelien\data\m12707\c11628_v1.nrm
+recon_type	2
+R_filter	1,0.500000
+Z_filter	0,0.500000
+rotate	0.000000
+X_offset	0.000000
+Y_offset	0.000000
+zoom	4.745200
+arc_correction	1
+image_data_type	4
+num_procs	2
+image_size	128
+scatter_correction	0
+!scatter_file_mode	0
+!save_scatter_output_file	0

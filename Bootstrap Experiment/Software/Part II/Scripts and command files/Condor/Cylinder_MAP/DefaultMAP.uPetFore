@@ -1,0 +1,22 @@
+#MicroPet FORE Reconstruction Settings - MAP
+
+rebin_type	0
+hires	1
+norm_filename  4HRNorm_v1.nrm
+recon_type	6
+X_offset	0.000000
+Y_offset	0.000000
+zoom	1.000000
+arc_correction	1
+image_data_type	4
+num_procs	1
+image_size	128
+scatter_correction	0
+!scatter_file_mode	0
+!save_scatter_output_file	0
+map_osem3d_iterations	2
+map_iterations	18
+map_beta	0.500000
+map_prior_type	1
+map_root_directory 	"C:\Program Files\Concorde Microsystems\microPET MAP Files"
+

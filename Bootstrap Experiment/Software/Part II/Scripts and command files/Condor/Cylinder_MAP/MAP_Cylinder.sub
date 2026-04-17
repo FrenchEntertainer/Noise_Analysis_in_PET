@@ -1,0 +1,30 @@
+universe = vanilla
+
+environment = path=c:\winnt\system32
+
+executable = MAP_Cylinder.bat
+
+transfer_input_files = Ge68Cylinder_v1_0.scn, Ge68Cylinder_v1_0.scn.hdr, Ge68Cylinder_v1_1.scn, \
+			     Ge68Cylinder_v1_1.scn.hdr, Ge68Cylinder_v1_2.scn, Ge68Cylinder_v1_2.scn.hdr, \
+			     Ge68Cylinder_v1_3.scn, Ge68Cylinder_v1_3.scn.hdr, Ge68Cylinder_v1_4.scn, \
+			     Ge68Cylinder_v1_4.scn.hdr, Ge68Cylinder_v1_5.scn, Ge68Cylinder_v1_5.scn.hdr, \
+			     Ge68Cylinder_v1_6.scn, Ge68Cylinder_v1_6.scn.hdr, Ge68Cylinder_v1_7.scn, \
+			     Ge68Cylinder_v1_7.scn.hdr, Ge68Cylinder_v1_8.scn, Ge68Cylinder_v1_8.scn.hdr, \
+			     Ge68Cylinder_v1_9.scn, Ge68Cylinder_v1_9.scn.hdr, ..\4HRNorm_v1.nrm, ..\4HRNorm_v1.nrm.hdr, \
+				..\DefaultMAP.uPetFore 
+
+initialdir = $(Process)
+
+requirements = ((Name=="BERNSTEIN.mirada-solutions.com" ) || (Name=="CABEZON.mirada-solutions.com") || \
+		   (Name=="telemann.mirada-solutions.com" ) || (Name=="orbital.mirada-solutions.com") || \
+		   (Name=="JIMI.mirada-solutions.com" ) || (Name=="weiss.mirada-solutions.com") || \
+		   (Name=="CORELLI.mirada-solutions.com" ) || (Name=="WOLF.mirada-solutions.com")  || \
+		   (Name=="ORFF.mirada-solutions.com" ) || (Name=="spohr.mirada-solutions.com" ))
+
+output = stdout.log
+
+error = stderr.log
+
+log = logfile.log
+
+queue 30
