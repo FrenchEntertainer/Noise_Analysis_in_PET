@@ -20,9 +20,6 @@ The work lead to 3 publications:
   - A. Louis, D. Schottlander, M. Brady, and J. Declerck, "Comparison of Bootstrap 
 Methods applied to PET Data for Image Noise Estimation," presented at Academy of 
 Molecular Imaging, Orlando, USA, 2006.
- -  D. Schottlander, A. Louis, M. Brady, and J. Declerck, "Preliminary evaluation of a 
-kinetic parameter estimator with application to direct parametric reconstruction," 
-presented at International Symposium on Biomedical Imaging, Arlington, Virginia, 
-USA, 2006.
+ -  D. Schottlander, A. Louis, M. Brady, and J. Declerck, "Preliminary evaluation of a kinetic parameter estimator with application to direct parametric reconstruction," 3rd IEEE International Symposium on Biomedical Imaging: Nano to Macro, 2006., Arlington, VA, USA, 2006, pp. 932-935, doi: 10.1109/ISBI.2006.1625072. https://ieeexplore.ieee.org/document/1625072
  - X. Pan, A. Louis, D. Schottlander, and J. Declerck, "Evaluation of weighting methods 
-for kinetic parameter estimation", presented at Society of Nuclear Medicine 
+for kinetic parameter estimation", presented at Society of Nuclear Medicine, Journal of Nuclear Medicine May 2006, 47 - https://jnm.snmjournals.org/content/47/suppl_1/363P.2
